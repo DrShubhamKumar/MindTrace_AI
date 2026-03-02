@@ -1,0 +1,257 @@
+{
+  "summary": {
+    "totalDaysAnalyzed": 7,
+    "overallRisk": "Medium",
+    "riskDistribution": {
+      "High": 0,
+      "Medium": 5,
+      "Low": 2
+    },
+    "nightVsDayUsageMinutes": {
+      "Night": 483.0,
+      "Day": 1015.0
+    },
+    "projectionTimeline": [
+      {
+        "year": 10,
+        "score": 82,
+        "label": "Projected attention capacity"
+      },
+      {
+        "year": 20,
+        "score": 67,
+        "label": "Projected attention capacity"
+      },
+      {
+        "year": 30,
+        "score": 55,
+        "label": "Projected attention capacity"
+      }
+    ],
+    "fragmentationScoreAvg": 16.75,
+    "dopamineLoopIntensityAvg": 54,
+    "sleepDebtLevel": "Medium",
+    "sleepDebtScore": 40.5,
+    "habitMomentumState": "Flexible",
+    "confidenceScore": 85,
+    "riskExplanation": "Key drivers: elevated night usage, high short-video exposure, attention fragmentation spikes, reward-loop intensity.",
+    "futureImpact": "Moderate attention decline possibility in long-term pattern",
+    "cognitiveOverload": "Periodic overload risk during multitasking peaks",
+    "dopamineWarning": "Mild reward-loop dependency signs",
+    "aiSuggestion": "Limit reels, reduce multitasking, add no-screen night window",
+    "recoverySimulation": {
+      "shortVideoHours": 1.42,
+      "nightUsageMinutes": 41.4,
+      "unlockCount": 47,
+      "message": "Projected improvement if short-video exposure and night usage decrease for 3 weeks."
+    }
+  },
+  "days": [
+    {
+      "date": "2026-02-25",
+      "shortVideoHours": 1.18,
+      "nightUsageMinutes": 68.0,
+      "nightUsageLevel": "Medium",
+      "unlockCount": 55,
+      "sessionFrequency": 38,
+      "fragmentationScore": 11.0,
+      "dopamineLoopIntensity": 43,
+      "risk": "Medium",
+      "futureImpact": "Moderate attention decline possibility in long-term pattern",
+      "cognitiveOverload": "Periodic overload risk during multitasking peaks",
+      "dopamineWarning": "Mild reward-loop dependency signs",
+      "aiSuggestion": "Limit reels, reduce multitasking, add no-screen night window"
+    },
+    {
+      "date": "2026-02-26",
+      "shortVideoHours": 3.93,
+      "nightUsageMinutes": 90.0,
+      "nightUsageLevel": "Medium",
+      "unlockCount": 83,
+      "sessionFrequency": 58,
+      "fragmentationScore": 17.96,
+      "dopamineLoopIntensity": 73,
+      "risk": "Medium",
+      "futureImpact": "Moderate attention decline possibility in long-term pattern",
+      "cognitiveOverload": "Periodic overload risk during multitasking peaks",
+      "dopamineWarning": "Mild reward-loop dependency signs",
+      "aiSuggestion": "Limit reels, reduce multitasking, add no-screen night window"
+    },
+    {
+      "date": "2026-02-27",
+      "shortVideoHours": 2.78,
+      "nightUsageMinutes": 50.0,
+      "nightUsageLevel": "Medium",
+      "unlockCount": 37,
+      "sessionFrequency": 25,
+      "fragmentationScore": 4.45,
+      "dopamineLoopIntensity": 43,
+      "risk": "Medium",
+      "futureImpact": "Moderate attention decline possibility in long-term pattern",
+      "cognitiveOverload": "Periodic overload risk during multitasking peaks",
+      "dopamineWarning": "Mild reward-loop dependency signs",
+      "aiSuggestion": "Limit reels, reduce multitasking, add no-screen night window"
+    },
+    {
+      "date": "2026-02-28",
+      "shortVideoHours": 0.73,
+      "nightUsageMinutes": 48.0,
+      "nightUsageLevel": "Medium",
+      "unlockCount": 95,
+      "sessionFrequency": 66,
+      "fragmentationScore": 45.11,
+      "dopamineLoopIntensity": 60,
+      "risk": "Medium",
+      "futureImpact": "Moderate attention decline possibility in long-term pattern",
+      "cognitiveOverload": "Periodic overload risk during multitasking peaks",
+      "dopamineWarning": "Mild reward-loop dependency signs",
+      "aiSuggestion": "Limit reels, reduce multitasking, add no-screen night window"
+    },
+    {
+      "date": "2026-03-01",
+      "shortVideoHours": 1.68,
+      "nightUsageMinutes": 30.0,
+      "nightUsageLevel": "Low",
+      "unlockCount": 54,
+      "sessionFrequency": 37,
+      "fragmentationScore": 11.48,
+      "dopamineLoopIntensity": 49,
+      "risk": "Low",
+      "futureImpact": "Low long-term attention decline risk with current pattern",
+      "cognitiveOverload": "Low overload risk",
+      "dopamineWarning": "No major dependency warning currently",
+      "aiSuggestion": "Maintain healthy digital habits and consistent sleep timing"
+    },
+    {
+      "date": "2026-03-02",
+      "shortVideoHours": 5.15,
+      "nightUsageMinutes": 57.0,
+      "nightUsageLevel": "Medium",
+      "unlockCount": 81,
+      "sessionFrequency": 56,
+      "fragmentationScore": 13.79,
+      "dopamineLoopIntensity": 67,
+      "risk": "Medium",
+      "futureImpact": "Moderate attention decline possibility in long-term pattern",
+      "cognitiveOverload": "Periodic overload risk during multitasking peaks",
+      "dopamineWarning": "Mild reward-loop dependency signs",
+      "aiSuggestion": "Limit reels, reduce multitasking, add no-screen night window"
+    },
+    {
+      "date": "2026-03-03",
+      "shortVideoHours": 1.07,
+      "nightUsageMinutes": 140.0,
+      "nightUsageLevel": "High",
+      "unlockCount": 61,
+      "sessionFrequency": 42,
+      "fragmentationScore": 13.48,
+      "dopamineLoopIntensity": 46,
+      "risk": "Low",
+      "futureImpact": "Low long-term attention decline risk with current pattern",
+      "cognitiveOverload": "Low overload risk",
+      "dopamineWarning": "No major dependency warning currently",
+      "aiSuggestion": "Maintain healthy digital habits and consistent sleep timing"
+    }
+  ],
+  "trends": {
+    "available": true,
+    "periods": {
+      "first": "3 days",
+      "second": "4 days"
+    },
+    "shortVideoHours": {
+      "first": 2.63,
+      "second": 2.16,
+      "trend": "down",
+      "changePercent": -18.0
+    },
+    "nightUsageMinutes": {
+      "first": 69.33,
+      "second": 68.75,
+      "trend": "stable",
+      "changePercent": -0.8
+    },
+    "unlockCount": {
+      "first": 58.3,
+      "second": 72.8,
+      "trend": "up",
+      "changePercent": 24.7
+    }
+  },
+  "streaks": {
+    "currentLowRiskStreak": 1,
+    "maxLowRiskStreak": 1,
+    "bestDay": {
+      "date": "2026-03-01",
+      "shortVideoHours": 1.68,
+      "nightUsageMinutes": 30.0,
+      "nightUsageLevel": "Low",
+      "unlockCount": 54,
+      "sessionFrequency": 37,
+      "fragmentationScore": 11.48,
+      "dopamineLoopIntensity": 49,
+      "risk": "Low",
+      "futureImpact": "Low long-term attention decline risk with current pattern",
+      "cognitiveOverload": "Low overload risk",
+      "dopamineWarning": "No major dependency warning currently",
+      "aiSuggestion": "Maintain healthy digital habits and consistent sleep timing"
+    },
+    "achievements": [
+      {
+        "id": "week_data",
+        "label": "Full week tracked",
+        "icon": "\ud83d\udcca"
+      }
+    ]
+  },
+  "recoveryPlan": [
+    {
+      "id": "night_cap",
+      "title": "Cap night usage to 30 minutes",
+      "priority": "high"
+    },
+    {
+      "id": "reduce_unlocks",
+      "title": "Reduce phone unlocks (batch check 2\u20133 times)",
+      "priority": "medium"
+    },
+    {
+      "id": "single_task",
+      "title": "Single-tasking: one app for 25 min then break",
+      "priority": "medium"
+    },
+    {
+      "id": "ai_tip",
+      "title": "Limit reels, reduce multitasking, add no-screen night window",
+      "priority": "low"
+    }
+  ],
+  "goalProgress": {
+    "set": true,
+    "goals": [
+      {
+        "goal": "Short video",
+        "target": "\u2264 40.0 hrs/day",
+        "actual": 2.36,
+        "status": "ok",
+        "percent": 6.0
+      },
+      {
+        "goal": "Night usage",
+        "target": "\u2264 60.0 min",
+        "actual": 69.0,
+        "status": "over",
+        "percent": 100
+      },
+      {
+        "goal": "Unlocks",
+        "target": "\u2264 40/day",
+        "actual": 67.0,
+        "status": "over",
+        "percent": 100
+      }
+    ],
+    "allMet": false,
+    "summary": "Some goals need attention."
+  }
+}

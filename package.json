@@ -1,0 +1,17 @@
+{
+  "name": "mindtrace-ai",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "install:all": "python -m pip install -r backend/requirements.txt && npm --prefix frontend install",
+    "start": "concurrently \"python backend/app.py\" \"npm --prefix frontend run dev -- --host\"",
+    "start:backend": "python backend/app.py",
+    "start:frontend": "npm --prefix frontend run dev -- --host",
+    "build:web": "npm --prefix frontend run build",
+    "android:sync": "npm --prefix frontend run cap:sync",
+    "android:open": "npm --prefix frontend run cap:android"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

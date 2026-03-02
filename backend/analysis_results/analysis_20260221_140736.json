@@ -1,0 +1,79 @@
+{
+  "summary": {
+    "totalDaysAnalyzed": 3,
+    "overallRisk": "High",
+    "riskDistribution": {
+      "High": 1,
+      "Medium": 1,
+      "Low": 1
+    },
+    "nightVsDayUsageMinutes": {
+      "Night": 253.0,
+      "Day": 346.0
+    },
+    "averageShortVideoHoursByRisk": {
+      "High": 3.63,
+      "Medium": 2.7,
+      "Low": 0.8
+    },
+    "projectionTimeline": [
+      {
+        "year": 10,
+        "score": 70,
+        "label": "Noticeable attention instability"
+      },
+      {
+        "year": 20,
+        "score": 82,
+        "label": "Deep focus endurance may reduce"
+      },
+      {
+        "year": 30,
+        "score": 90,
+        "label": "High cognitive fatigue susceptibility"
+      }
+    ],
+    "futureImpact": "Strong attention span decline trend across 10-30 years",
+    "cognitiveOverload": "High overload risk due to fragmented focus loops",
+    "dopamineWarning": "Possible dopamine dependency reinforcement pattern",
+    "aiSuggestion": "Reduce short-video exposure, fixed deep-work schedule, daily long-form reading"
+  },
+  "days": [
+    {
+      "date": "2026-02-17",
+      "shortVideoHours": 3.63,
+      "nightUsageMinutes": 125.0,
+      "nightUsageLevel": "High",
+      "unlockCount": 84,
+      "risk": "High",
+      "futureImpact": "Strong attention span decline trend across 10-30 years",
+      "cognitiveOverload": "High overload risk due to fragmented focus loops",
+      "dopamineWarning": "Possible dopamine dependency reinforcement pattern",
+      "aiSuggestion": "Reduce short-video exposure, fixed deep-work schedule, daily long-form reading"
+    },
+    {
+      "date": "2026-02-18",
+      "shortVideoHours": 2.7,
+      "nightUsageMinutes": 92.0,
+      "nightUsageLevel": "Medium",
+      "unlockCount": 74,
+      "risk": "Medium",
+      "futureImpact": "Moderate attention decline possibility in long-term pattern",
+      "cognitiveOverload": "Periodic overload risk during multitasking peaks",
+      "dopamineWarning": "Mild reward-loop dependency signs",
+      "aiSuggestion": "Limit reels, reduce multitasking, add no-screen night window"
+    },
+    {
+      "date": "2026-02-19",
+      "shortVideoHours": 0.8,
+      "nightUsageMinutes": 36.0,
+      "nightUsageLevel": "Low",
+      "unlockCount": 38,
+      "risk": "Low",
+      "futureImpact": "Low long-term attention decline risk with current pattern",
+      "cognitiveOverload": "Low overload risk",
+      "dopamineWarning": "No major dependency warning currently",
+      "aiSuggestion": "Maintain healthy digital habits and consistent sleep timing"
+    }
+  ]
+}

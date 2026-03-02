@@ -1,0 +1,173 @@
+{
+  "deviceId": "laptop-web-test",
+  "days": [
+    {
+      "appUsage": [
+        {
+          "appName": "YouTube",
+          "minutes": 45
+        },
+        {
+          "appName": "Chrome",
+          "minutes": 23
+        },
+        {
+          "appName": "LinkedIn",
+          "minutes": 27
+        },
+        {
+          "appName": "Gmail",
+          "minutes": 59
+        }
+      ],
+      "date": "2026-02-24",
+      "nightUsageMinutes": 76,
+      "sessionFrequency": 51,
+      "unlockCount": 73
+    },
+    {
+      "appUsage": [
+        {
+          "appName": "YouTube",
+          "minutes": 83
+        },
+        {
+          "appName": "Chrome",
+          "minutes": 35
+        },
+        {
+          "appName": "LinkedIn",
+          "minutes": 19
+        },
+        {
+          "appName": "Gmail",
+          "minutes": 41
+        }
+      ],
+      "date": "2026-02-25",
+      "nightUsageMinutes": 100,
+      "sessionFrequency": 51,
+      "unlockCount": 73
+    },
+    {
+      "appUsage": [
+        {
+          "appName": "YouTube",
+          "minutes": 51
+        },
+        {
+          "appName": "Instagram",
+          "minutes": 100
+        },
+        {
+          "appName": "Chrome",
+          "minutes": 28
+        },
+        {
+          "appName": "WhatsApp",
+          "minutes": 39
+        }
+      ],
+      "date": "2026-02-26",
+      "nightUsageMinutes": 113,
+      "sessionFrequency": 47,
+      "unlockCount": 68
+    },
+    {
+      "appUsage": [
+        {
+          "appName": "YouTube",
+          "minutes": 57
+        },
+        {
+          "appName": "Instagram",
+          "minutes": 43
+        },
+        {
+          "appName": "Telegram",
+          "minutes": 47
+        },
+        {
+          "appName": "Reddit",
+          "minutes": 45
+        }
+      ],
+      "date": "2026-02-27",
+      "nightUsageMinutes": 126,
+      "sessionFrequency": 53,
+      "unlockCount": 77
+    },
+    {
+      "appUsage": [
+        {
+          "appName": "YouTube",
+          "minutes": 103
+        },
+        {
+          "appName": "Chrome",
+          "minutes": 47
+        },
+        {
+          "appName": "LinkedIn",
+          "minutes": 58
+        },
+        {
+          "appName": "Gmail",
+          "minutes": 50
+        }
+      ],
+      "date": "2026-02-28",
+      "nightUsageMinutes": 114,
+      "sessionFrequency": 54,
+      "unlockCount": 78
+    },
+    {
+      "appUsage": [
+        {
+          "appName": "YouTube",
+          "minutes": 21
+        },
+        {
+          "appName": "Instagram",
+          "minutes": 66
+        },
+        {
+          "appName": "Chrome",
+          "minutes": 53
+        },
+        {
+          "appName": "WhatsApp",
+          "minutes": 21
+        }
+      ],
+      "date": "2026-03-01",
+      "nightUsageMinutes": 59,
+      "sessionFrequency": 35,
+      "unlockCount": 51
+    },
+    {
+      "appUsage": [
+        {
+          "appName": "YouTube",
+          "minutes": 68
+        },
+        {
+          "appName": "Instagram",
+          "minutes": 63
+        },
+        {
+          "appName": "Chrome",
+          "minutes": 24
+        },
+        {
+          "appName": "WhatsApp",
+          "minutes": 18
+        }
+      ],
+      "date": "2026-03-02",
+      "nightUsageMinutes": 136,
+      "sessionFrequency": 67,
+      "unlockCount": 97
+    }
+  ]
+}

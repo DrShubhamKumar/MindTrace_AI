@@ -1,0 +1,16 @@
+MindTrace AI - Ethical & Privacy Notice
+
+MindTrace AI collects only:
+- App usage duration (UsageStats)
+- Night usage minutes
+- Screen unlock count
+- Session frequency (estimated)
+
+MindTrace AI does NOT collect:
+- Messages
+- Contacts
+- Photos or media
+- Keystrokes
+- Personal content
+
+All data remains local to the device and the user-controlled backend.

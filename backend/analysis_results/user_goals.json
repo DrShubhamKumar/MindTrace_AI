@@ -1,0 +1,5 @@
+{
+  "maxShortVideoHours": 40.0,
+  "maxNightUsageMinutes": 60.0,
+  "maxUnlocksPerDay": 40
+}

@@ -1,0 +1,54 @@
+{
+  "summary": {
+    "totalDaysAnalyzed": 3,
+    "overallRisk": "High",
+    "riskDistribution": {
+      "High": 1,
+      "Medium": 1,
+      "Low": 1
+    },
+    "nightVsDayUsageMinutes": {
+      "Night": 235.0,
+      "Day": 322.0
+    },
+    "projectionTimeline": [
+      {"year": 10, "score": 74, "label": "Projected attention capacity"},
+      {"year": 20, "score": 54, "label": "Projected attention capacity"},
+      {"year": 30, "score": 40, "label": "Projected attention capacity"}
+    ],
+    "fragmentationScoreAvg": 12.4,
+    "dopamineLoopIntensityAvg": 68,
+    "sleepDebtLevel": "High",
+    "sleepDebtScore": 76.5,
+    "habitMomentumState": "Locked-High",
+    "confidenceScore": 78,
+    "riskExplanation": "Key drivers: elevated night usage, high short-video exposure, attention fragmentation spikes.",
+    "futureImpact": "Strong attention span decline trend across 10-30 years",
+    "cognitiveOverload": "High overload risk due to fragmented focus loops",
+    "dopamineWarning": "Possible dopamine dependency reinforcement pattern",
+    "aiSuggestion": "Reduce short-video exposure, fixed deep-work schedule, daily long-form reading",
+    "recoverySimulation": {
+      "shortVideoHours": 2.1,
+      "nightUsageMinutes": 64.0,
+      "unlockCount": 46,
+      "message": "Projected improvement if short-video exposure and night usage decrease for 3 weeks."
+    }
+  },
+  "days": [
+    {
+      "date": "2026-02-17",
+      "shortVideoHours": 3.6,
+      "nightUsageMinutes": 125.0,
+      "nightUsageLevel": "High",
+      "unlockCount": 84,
+      "sessionFrequency": 52,
+      "fragmentationScore": 17.3,
+      "dopamineLoopIntensity": 74,
+      "risk": "High",
+      "futureImpact": "Strong attention span decline trend across 10-30 years",
+      "cognitiveOverload": "High overload risk due to fragmented focus loops",
+      "dopamineWarning": "Possible dopamine dependency reinforcement pattern",
+      "aiSuggestion": "Reduce short-video exposure, fixed deep-work schedule, daily long-form reading"
+    }
+  ]
+}

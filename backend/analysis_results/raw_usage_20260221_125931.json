@@ -1,0 +1,62 @@
+{
+  "days": [
+    {
+      "appUsage": [
+        {
+          "appName": "YouTube",
+          "minutes": 130
+        },
+        {
+          "appName": "Instagram",
+          "minutes": 88
+        },
+        {
+          "appName": "Chrome",
+          "minutes": 50
+        }
+      ],
+      "date": "2026-02-17",
+      "nightUsageMinutes": 125,
+      "unlockCount": 84
+    },
+    {
+      "appUsage": [
+        {
+          "appName": "YouTube",
+          "minutes": 102
+        },
+        {
+          "appName": "Instagram",
+          "minutes": 60
+        },
+        {
+          "appName": "WhatsApp",
+          "minutes": 48
+        }
+      ],
+      "date": "2026-02-18",
+      "nightUsageMinutes": 92,
+      "unlockCount": 74
+    },
+    {
+      "appUsage": [
+        {
+          "appName": "YouTube",
+          "minutes": 48
+        },
+        {
+          "appName": "Chrome",
+          "minutes": 46
+        },
+        {
+          "appName": "LinkedIn",
+          "minutes": 27
+        }
+      ],
+      "date": "2026-02-19",
+      "nightUsageMinutes": 36,
+      "unlockCount": 38
+    }
+  ],
+  "deviceId": "laptop-test"
+}

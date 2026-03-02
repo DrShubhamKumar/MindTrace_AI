@@ -1,0 +1,8 @@
+{
+	"appId": "com.mindtrace.ai",
+	"appName": "MindTrace AI",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https"
+	}
+}
